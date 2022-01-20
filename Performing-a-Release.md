@@ -1,5 +1,3 @@
-# Performing a Pypi Release
-
 Releases are (at the moment) managed by CI system for uploads to pypi.
 
 ## Steps to Pypi Release
