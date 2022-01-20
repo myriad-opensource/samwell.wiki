@@ -12,3 +12,5 @@ git push origin <NEW_VERSION_STRING>
 
 3. Make a new release via Github (see [this webpage](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release) for instructions on creating a release. Be sure to include descriptive release notes.
 
+This will trigger CI, that should, if approved, push the new release to pypi.
+
